@@ -1,0 +1,317 @@
+.hero {
+  width: 100%;
+  min-height: 690px;
+  padding: 100px 0 45px;
+  background: #FFFFFF;
+  overflow: hidden;
+}
+
+.hero-container {
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 35px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 85px;
+}
+
+/* LEFT CONTENT */
+
+.hero-content {
+  max-width: 620px;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background: #F0FAFA;
+  border: 1px solid #DCEBEC;
+  border-radius: 50px;
+  color: #007F91;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 30px;
+}
+
+.hero-content h1 {
+  color: #172D33;
+  font-size: clamp(55px, 6vw, 78px);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -4px;
+}
+
+.hero-content h1 span {
+  color: #007F91;
+}
+
+.hero-description {
+  max-width: 500px;
+  margin-top: 25px;
+  color: #64777C;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 32px;
+}
+
+.hero-primary,
+.hero-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 22px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.hero-primary {
+  background: #007F91;
+  color: #FFFFFF;
+}
+
+.hero-primary:hover {
+  background: #00AFC0;
+  transform: translateY(-3px);
+}
+
+.hero-secondary {
+  color: #007F91;
+  border: 1px solid #BFD9DC;
+}
+
+.hero-secondary:hover {
+  background: #F0FAFA;
+  border-color: #00AFC0;
+}
+
+/* RIGHT EXPERTISE */
+
+.hero-expertise {
+  width: 100%;
+}
+
+.expertise-heading {
+  margin-bottom: 25px;
+}
+
+.expertise-heading > span {
+  color: #00AFC0;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.expertise-heading h2 {
+  margin-top: 12px;
+  color: #172D33;
+  font-size: 34px;
+  line-height: 1.25;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.expertise-heading h2 span {
+  color: #007F91;
+}
+
+.expertise-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px;
+  margin-top: 13px;
+  background: #F4FAFA;
+  border: 1px solid #DCEBEC;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.expertise-card:hover {
+  background: #FFFFFF;
+  border-color: #00AFC0;
+  transform: translateX(6px);
+  box-shadow: 0 12px 30px rgba(0, 127, 145, 0.07);
+}
+
+.expertise-icon {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #E3F7F8;
+  color: #007F91;
+  border-radius: 9px;
+}
+
+.expertise-info {
+  flex: 1;
+}
+
+.expertise-info > span {
+  color: #00AFC0;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.expertise-info h3 {
+  margin-top: 4px;
+  color: #172D33;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.expertise-info p {
+  margin-top: 6px;
+  color: #64777C;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.expertise-arrow {
+  flex-shrink: 0;
+  color: #007F91;
+}
+
+/* STATISTICS */
+
+.hero-statistics {
+  max-width: 1230px;
+  margin: 85px auto 0;
+  padding: 28px 35px 0;
+  border-top: 1px solid #DCEBEC;
+  display: flex;
+  align-items: center;
+  gap: 45px;
+}
+
+.hero-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.hero-stat strong {
+  color: #007F91;
+  font-size: 32px;
+  font-weight: 900;
+}
+
+.hero-stat span {
+  color: #64777C;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.hero-stat-divider {
+  height: 48px;
+  width: 1px;
+  background: #DCEBEC;
+}
+
+.hero-stat-note {
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  text-align: right;
+  color: #64777C;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 65px;
+  }
+
+  .hero-content {
+    max-width: 750px;
+  }
+
+  .hero-expertise {
+    max-width: 750px;
+  }
+
+  .hero-statistics {
+    margin-top: 65px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 75px 0 35px;
+  }
+
+  .hero-container {
+    padding: 0 20px;
+    gap: 50px;
+  }
+
+  .hero-content h1 {
+    font-size: 48px;
+    letter-spacing: -2px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .expertise-heading h2 {
+    font-size: 28px;
+  }
+
+  .expertise-card {
+    padding: 17px;
+    gap: 12px;
+  }
+
+  .expertise-info h3 {
+    font-size: 14px;
+  }
+
+  .expertise-info p {
+    font-size: 11px;
+  }
+
+  .expertise-icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .hero-statistics {
+    margin-top: 55px;
+    padding: 25px 20px 0;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .hero-stat strong {
+    font-size: 27px;
+  }
+
+  .hero-stat-note {
+    width: 100%;
+    margin: 15px 0 0;
+    text-align: left;
+  }
+}

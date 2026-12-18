@@ -1,0 +1,149 @@
+.process-section {
+  width: 100%;
+  padding: 110px 25px;
+  background: #F4FAFA;
+}
+
+.process-container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+.process-heading {
+  max-width: 750px;
+  margin-bottom: 65px;
+}
+
+.process-label {
+  display: inline-block;
+  color: #00AFC0;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.process-heading h2 {
+  color: #172D33;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 850;
+  line-height: 1.15;
+  margin-bottom: 20px;
+}
+
+.process-heading h2 span {
+  color: #007F91;
+}
+
+.process-heading p {
+  max-width: 620px;
+  color: #64777C;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Timeline */
+
+.process-timeline {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #DCEBEC;
+  border-left: 1px solid #DCEBEC;
+}
+
+.process-step {
+  position: relative;
+  min-height: 240px;
+  padding: 30px;
+  background: #FFFFFF;
+  border-right: 1px solid #DCEBEC;
+  border-bottom: 1px solid #DCEBEC;
+  transition: all 0.35s ease;
+}
+
+.process-step:hover {
+  background: #F8FCFC;
+  transform: translateY(-5px);
+  z-index: 2;
+  box-shadow: 0 15px 35px rgba(0, 127, 145, 0.08);
+}
+
+.process-step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.process-number {
+  color: #00AFC0;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.process-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #007F91;
+  background: #E8F9FA;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.process-step:hover .process-icon {
+  color: #FFFFFF;
+  background: #007F91;
+}
+
+.process-step h3 {
+  color: #172D33;
+  font-size: 20px;
+  font-weight: 750;
+  margin-bottom: 12px;
+}
+
+.process-step p {
+  color: #64777C;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Tablet */
+
+@media (max-width: 850px) {
+  .process-timeline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .process-section {
+    padding: 75px 20px;
+  }
+
+  .process-heading {
+    margin-bottom: 40px;
+  }
+
+  .process-heading p {
+    font-size: 14px;
+  }
+
+  .process-timeline {
+    grid-template-columns: 1fr;
+  }
+
+  .process-step {
+    min-height: 210px;
+    padding: 25px;
+  }
+
+  .process-step h3 {
+    font-size: 19px;
+  }
+}

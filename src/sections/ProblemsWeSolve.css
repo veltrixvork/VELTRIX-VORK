@@ -1,0 +1,153 @@
+.problems-section {
+  width: 100%;
+  padding: 110px 25px;
+  background: #F4FAFA;
+}
+
+.problems-container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+.problems-heading {
+  max-width: 700px;
+  margin-bottom: 55px;
+}
+
+.problems-label {
+  display: inline-block;
+  color: #00AFC0;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.problems-heading h2 {
+  color: #172D33;
+  font-size: clamp(34px, 5vw, 52px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.problems-heading h2 span {
+  color: #007F91;
+}
+
+.problems-heading p {
+  color: #64777C;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 620px;
+}
+
+.problems-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.problem-card {
+  position: relative;
+  min-height: 310px;
+  padding: 30px 25px;
+  background: #FFFFFF;
+  border: 1px solid #DCEBEC;
+  border-radius: 12px;
+  transition: all 0.35s ease;
+}
+
+.problem-card:hover {
+  transform: translateY(-9px);
+  border-color: #00AFC0;
+  box-shadow: 0 18px 40px rgba(0, 127, 145, 0.10);
+}
+
+.problem-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.problem-number {
+  color: #A5B8BB;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.problem-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #E8F9FA;
+  color: #007F91;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.problem-card:hover .problem-icon {
+  background: #007F91;
+  color: #FFFFFF;
+}
+
+.problem-card h3 {
+  color: #172D33;
+  font-size: 19px;
+  font-weight: 750;
+  margin-bottom: 14px;
+}
+
+.problem-card p {
+  color: #64777C;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.problem-arrow {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  color: #00AFC0;
+  background: #F0FAFA;
+  border-radius: 50%;
+}
+
+/* Tablet */
+
+@media (max-width: 1050px) {
+  .problems-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .problems-section {
+    padding: 75px 20px;
+  }
+
+  .problems-heading {
+    margin-bottom: 35px;
+  }
+
+  .problems-heading p {
+    font-size: 14px;
+  }
+
+  .problems-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .problem-card {
+    min-height: 270px;
+  }
+}

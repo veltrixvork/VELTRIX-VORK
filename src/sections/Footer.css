@@ -1,0 +1,132 @@
+.footer-section {
+  width: 100%;
+  padding: 75px 25px 25px;
+  background: #FFFFFF;
+  border-top: 1px solid #DCEBEC;
+}
+
+.footer-container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 55px;
+  padding-bottom: 60px;
+}
+
+.footer-brand img {
+  width: 155px;
+  height: 65px;
+  object-fit: contain;
+  margin-bottom: 18px;
+}
+
+.footer-brand p {
+  max-width: 300px;
+  color: #64777C;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.footer-brand > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #007F91;
+  font-size: 14px;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.footer-brand > a:hover {
+  color: #00AFC0;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer-links h3 {
+  color: #172D33;
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  color: #64777C;
+  font-size: 13px;
+  transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #007F91;
+  transform: translateX(4px);
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 25px;
+  border-top: 1px solid #DCEBEC;
+}
+
+.footer-bottom p {
+  color: #64777C;
+  font-size: 12px;
+}
+
+.footer-bottom a {
+  color: #007F91;
+  font-size: 13px;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.footer-bottom a:hover {
+  color: #00AFC0;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .footer-main {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 45px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 550px) {
+  .footer-section {
+    padding: 60px 20px 22px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 20px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}

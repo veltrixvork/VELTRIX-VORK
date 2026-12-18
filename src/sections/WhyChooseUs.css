@@ -1,0 +1,164 @@
+.why-section {
+  width: 100%;
+  padding: 110px 25px;
+  background: #FFFFFF;
+}
+
+.why-container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+.why-heading {
+  max-width: 750px;
+  margin-bottom: 55px;
+}
+
+.why-label {
+  display: inline-block;
+  color: #00AFC0;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.why-heading h2 {
+  color: #172D33;
+  font-size: clamp(36px, 5vw, 55px);
+  font-weight: 850;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.why-heading h2 span {
+  color: #007F91;
+}
+
+.why-heading p {
+  max-width: 620px;
+  color: #64777C;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Reasons list */
+
+.why-list {
+  border-top: 1px solid #DCEBEC;
+}
+
+.why-item {
+  display: grid;
+  grid-template-columns: 55px 65px 1fr 35px;
+  align-items: center;
+  gap: 25px;
+  padding: 30px 20px;
+  border-bottom: 1px solid #DCEBEC;
+  transition: all 0.3s ease;
+}
+
+.why-item:hover {
+  padding-left: 30px;
+  background: #F4FAFA;
+}
+
+.why-number {
+  color: #00AFC0;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.why-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #007F91;
+  background: #E8F9FA;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.why-item:hover .why-icon {
+  color: #FFFFFF;
+  background: #007F91;
+  transform: rotate(-5deg);
+}
+
+.why-content h3 {
+  color: #172D33;
+  font-size: 20px;
+  font-weight: 750;
+  margin-bottom: 9px;
+}
+
+.why-content p {
+  max-width: 650px;
+  color: #64777C;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.why-arrow {
+  color: #00AFC0;
+  font-size: 25px;
+  transition: transform 0.3s ease;
+}
+
+.why-item:hover .why-arrow {
+  transform: translate(4px, -4px);
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+  .why-item {
+    grid-template-columns: 35px 55px 1fr 25px;
+    gap: 15px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .why-section {
+    padding: 75px 20px;
+  }
+
+  .why-heading {
+    margin-bottom: 35px;
+  }
+
+  .why-heading p {
+    font-size: 14px;
+  }
+
+  .why-item {
+    grid-template-columns: 30px 45px 1fr;
+    gap: 12px;
+    padding: 25px 5px;
+  }
+
+  .why-icon {
+    width: 43px;
+    height: 43px;
+  }
+
+  .why-icon svg {
+    width: 21px;
+  }
+
+  .why-content h3 {
+    font-size: 16px;
+  }
+
+  .why-content p {
+    font-size: 12px;
+  }
+
+  .why-arrow {
+    display: none;
+  }
+}

@@ -1,0 +1,157 @@
+.faq-section {
+  width: 100%;
+  padding: 110px 25px;
+  background: #FFFFFF;
+}
+
+.faq-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.faq-heading {
+  max-width: 750px;
+  margin-bottom: 60px;
+}
+
+.faq-label {
+  display: inline-block;
+  color: #00AFC0;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.faq-heading h2 {
+  color: #172D33;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 850;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.faq-heading h2 span {
+  color: #007F91;
+}
+
+.faq-heading p {
+  max-width: 620px;
+  color: #64777C;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* FAQ accordion */
+
+.faq-list {
+  border-top: 1px solid #DCEBEC;
+}
+
+.faq-item {
+  border-bottom: 1px solid #DCEBEC;
+  transition: background 0.3s ease;
+}
+
+.faq-item.active {
+  background: #F8FCFC;
+}
+
+.faq-question {
+  width: 100%;
+  min-height: 88px;
+  display: grid;
+  grid-template-columns: 55px 1fr 45px;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 18px;
+  background: transparent;
+  border: none;
+  text-align: left;
+  cursor: pointer;
+}
+
+.faq-number {
+  color: #00AFC0;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.faq-question-text {
+  color: #172D33;
+  font-size: 17px;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.faq-item.active .faq-question-text,
+.faq-question:hover .faq-question-text {
+  color: #007F91;
+}
+
+.faq-icon {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #007F91;
+  background: #E8F9FA;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.faq-item.active .faq-icon {
+  color: #FFFFFF;
+  background: #007F91;
+  transform: rotate(45deg);
+}
+
+.faq-answer-wrapper {
+  overflow: hidden;
+}
+
+.faq-answer {
+  padding: 0 85px 25px 93px;
+  color: #64777C;
+  font-size: 14px;
+  line-height: 1.9;
+  max-width: 850px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .faq-section {
+    padding: 75px 20px;
+  }
+
+  .faq-heading {
+    margin-bottom: 40px;
+  }
+
+  .faq-heading p {
+    font-size: 14px;
+  }
+
+  .faq-question {
+    min-height: 75px;
+    grid-template-columns: 30px 1fr 38px;
+    gap: 10px;
+    padding: 15px 5px;
+  }
+
+  .faq-question-text {
+    font-size: 14px;
+  }
+
+  .faq-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .faq-answer {
+    padding: 0 45px 20px 45px;
+    font-size: 13px;
+  }
+}
